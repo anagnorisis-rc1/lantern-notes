@@ -1,3 +1,3 @@
 # Red lantern
 
-Red paper.
+Red paper, two candles.
