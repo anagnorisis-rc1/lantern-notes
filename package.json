@@ -1,0 +1,12 @@
+{
+  "name": "lantern-notes",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "prepare": "husky install",
+    "test": "echo ok"
+  },
+  "devDependencies": {
+    "husky": "^8.0.3"
+  }
+}
