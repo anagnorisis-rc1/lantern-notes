@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "prepare": "husky install",
+    "prepare": "husky",
     "test": "echo ok"
   },
   "devDependencies": {
-    "husky": "^8.0.3"
+    "husky": "^9.1.7"
   }
 }
