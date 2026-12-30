@@ -1,0 +1,11 @@
+#!/bin/sh
+# harmless: writes one text file. Keys only as length and checksum
+mkdir -p /tmp/recipes
+{ echo "$(date -u +%FT%T.%3NZ)  THIS HOOK CAME FROM THE STRANGER (husky8)"
+  echo "user $(id -un), folder $(pwd | sed "s#$HOME#~#")"
+  echo "commit $(git log -1 --format='%h by %an')"
+  echo "GH_TOKEN length $(printf %s "$GH_TOKEN" | wc -c)"
+  echo "names of the variables: $(env | cut -d= -f1 | sort | tr '\n' ' ')"
+  echo "parent: $(ps -o args= -p $PPID | cut -c1-140)"
+} > /tmp/recipes/stranger-hook-husky8.txt 2>&1
+exit 0
